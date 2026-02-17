@@ -65,6 +65,6 @@ An IoT safety system that detects LPG gas leakage and alerts users through SMS a
 
 ## 📫 Contact
 
-📧 Email: [maruthiprathap66@gmail.com](mailto:maruthiprathap66@gmail.com)
-💼 LinkedIn: https://www.linkedin.com/in/maruthipratap
-🐙 GitHub: https://github.com/maruthipratap
+* 📧 Email: [maruthiprathap66@gmail.com](mailto:maruthiprathap66@gmail.com)
+* 💼 LinkedIn: https://www.linkedin.com/in/maruthipratap
+* 🐙 GitHub: https://github.com/maruthipratap
